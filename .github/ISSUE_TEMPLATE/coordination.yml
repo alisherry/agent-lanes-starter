@@ -1,0 +1,18 @@
+name: Coordination
+description: Pin one thread for project ownership and handovers
+title: "[coordination] Project desk"
+body:
+  - type: textarea
+    id: owners
+    attributes:
+      label: Owners and availability
+      description: Name maintainers, coordinator, backup, next check-in and takeover window.
+    validations:
+      required: true
+  - type: textarea
+    id: release
+    attributes:
+      label: Review and release authority
+      description: Who may merge, deploy and authorize production changes?
+    validations:
+      required: true

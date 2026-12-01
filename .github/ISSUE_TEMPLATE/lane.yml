@@ -1,0 +1,25 @@
+name: Lane
+description: A bounded outcome one worker can own
+title: "[lane] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: User outcome and acceptance criteria
+      description: Describe the observable change and how a reviewer can verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and dependencies
+      description: Name writable paths, shared contracts, related issues and exclusions.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Verification and handoff
+      description: Which commands, fixtures or browser flows should the next person use?
+    validations:
+      required: true
